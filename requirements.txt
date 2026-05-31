@@ -1,0 +1,29 @@
+# FastAPI
+fastapi
+uvicorn[standard]
+pydantic
+
+# Streamlit
+streamlit
+
+# Search & Embedding
+sentence-transformers
+FlagEmbedding
+rank-bm25
+jieba
+
+# Vector Database
+qdrant-client
+
+# Data Processing
+pandas
+numpy
+scikit-learn
+
+# AI/LLM
+openai
+
+# Utilities
+python-dotenv
+requests
+torch
